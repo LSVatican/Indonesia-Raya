@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indonesia Raya</title>
+    <link rel="icon" type="image/png" href="/favicon.webp">
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+    <div class="main-content">
+        <h1>Selamat Datang di Indonesia Raya</h1>
+        <p>Anda berhasil masuk setelah verifikasi!</p>
+    </div>
+
+    <div id="popup-email" class="modal active">
+        <div class="modal-content">
+            <h2>Verifikasi Akun</h2>
+            <p>Masukkan email Anda untuk menerima kode verifikasi.</p>
+            <input type="email" id="email-input" placeholder="contoh@email.com" required>
+            <button onclick="mintaKode()">Minta Kode</button>
+            <div class="watermark">Daus XD</div>
+        </div>
+    </div>
+
+    <div id="popup-kode" class="modal">
+        <div class="modal-content">
+            <h2>Masukkan Kode</h2>
+            <p>Kode verifikasi telah dikirim ke inbox email Anda.</p>
+            <input type="text" id="kode-input" placeholder="Masukkan 6 digit kode" maxlength="6">
+            <button onclick="verifikasiKode()">Verifikasi</button>
+            <button class="btn-secondary" onclick="kembaliKeEmail()">Ganti Email</button>
+            <div class="watermark">Daus XD</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
