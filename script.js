@@ -1,6 +1,6 @@
 // Inisialisasi EmailJS
 (function() {
-    emailjs.init("vdelEzW6EAqoIaxfr"); 
+    emailjs.init("jhX0MihP83DAqt6BU"); 
 })();
 
 let kodeGenerasi = "";
